@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>실업급여 계산기 — 2027년 구직급여·조기재취업수당·실업크레딧 통합 판정 | 실업급여플랜</title>
+<meta name="description" content="이직 전 3개월 임금·나이·고용보험 가입기간을 넣으면 2026년·2027년 1일 구직급여일액(2027년 하한 68,480원·현행 상한 68,100원 역전 반영), 소정급여일수, 조기재취업수당(잔여일수 50%), 실업크레딧(인정소득 상한 70만 원·보험료 75% 지원)을 한 번에 판정합니다. 회원가입 없이 브라우저에서만 계산합니다.">
+<meta name="keywords" content="실업급여 계산기, 2027 실업급여, 구직급여 하한액 68480, 구직급여 상한액 68100, 실업급여 상한 70568, 최저임금 10700, 소정급여일수, 조기재취업수당 계산, 조기재취업수당 50%, 실업크레딧, 인정소득 70만원, 국민연금 보험료 75% 지원, 고용보험법 시행령 제2026-446호, 실업급여플랜">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="tldR3Ye_xc5_NdtmMdgGuYQ8KIDD53MluiDKv1t4-3Y">
+<meta name="naver-site-verification" content="cfa4a30b9a286ac59415d08c323de349792c9cec">
+<meta name="author" content="UnemploymentPlan">
+<meta name="theme-color" content="#1d4e89" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1218" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://jkjh4214-art.github.io/unemployment-plan/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=20261217a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="실업급여플랜 UnemploymentPlan">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="실업급여·조기재취업수당·실업크레딧 통합 판정 — 실업급여플랜">
+<meta property="og:description" content="2027년 이직자 하한 68,480원이 현행 상한 68,100원을 넘는 역전까지 반영. 1일 구직급여일액·소정급여일수·조기재취업수당 50%·실업크레딧 75% 지원을 한 화면에서 계산합니다.">
+<meta property="og:url" content="https://jkjh4214-art.github.io/unemployment-plan/">
+<meta property="og:image" content="https://jkjh4214-art.github.io/unemployment-plan/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="실업급여플랜 — 실업급여·조기재취업수당·실업크레딧 통합 판정기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실업급여 계산기 2027 — 조기재취업수당·실업크레딧 통합 판정">
+<meta name="twitter:description" content="2027년 하한 68,480원·현행 상한 68,100원 역전, 개정안 상한 70,568원(공포 전). 구직급여·조기재취업수당·실업크레딧을 한 번에.">
+<meta name="twitter:image" content="https://jkjh4214-art.github.io/unemployment-plan/og-cover.png">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3ELPQWRYY4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3ELPQWRYY4');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "실업급여플랜 — 실업급여·조기재취업수당·실업크레딧 통합 판정기",
+  "alternateName": "UnemploymentPlan Korea unemployment benefit, early reemployment allowance and unemployment credit calculator",
+  "url": "https://jkjh4214-art.github.io/unemployment-plan/",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Government benefit calculator",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "이직 전 3개월 임금·나이·고용보험 가입기간으로 2026년·2027년 구직급여일액과 소정급여일수, 조기재취업수당(잔여 소정급여일수 50%), 실업크레딧(인정소득 상한 70만 원·연금보험료 75% 지원)을 계산하는 무료 웹 도구입니다. 2027년 최저임금 10,700원 기준 하한 68,480원이 현행 상한 68,100원을 넘는 역전과 시행령 개정안(공고 제2026-446호, 공포 전) 상한 70,568원을 분리해 보여줍니다.",
+  "featureList": [
+    "2026년·2027년 1일 구직급여일액 — 기초일액 60%, 상한·하한, 2027년 하한·상한 역전 반영",
+    "소정급여일수 — 이직 당시 나이(50세)·장애인·고용보험 피보험기간별 120~270일",
+    "조기재취업수당 — 잔여 소정급여일수 50%, 14일 경과·12개월 계속 고용·월 300만 원 미만 요건 판정",
+    "실업크레딧 — 인정소득(상한 70만 원)·연금보험료 9.5%/10.0%·국가 지원 75%·본인 부담 25%",
+    "끝까지 수급 vs 조기재취업(실업크레딧 포함) 합산 비교",
+    "2027년 시행령 개정안(입법예고, 공포 전) 시행 가정과 현행 조문 분리 표기",
+    "결과 이미지(1080×1350) 저장과 조건 링크 공유"
+  ],
+  "publisher": { "@type": "Organization", "name": "UnemploymentPlan" }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ── 히어로 ───────────────────────────────────────────── -->
+  <header class="hero">
+    <div class="brand"><span class="dot">실</span> 실업급여플랜 <span class="brand-en">UnemploymentPlan</span></div>
+    <h1>퇴사 전에 확인하는 <span class="hl">실업급여·조기재취업수당·실업크레딧</span></h1>
+    <p class="lead">이직 전 3개월 임금과 나이·고용보험 가입기간을 넣으면 <strong>1일 구직급여일액</strong>과 <strong>소정급여일수</strong>, 남은 일수의 <strong>50%</strong>를 한 번에 받는 <strong>조기재취업수당</strong>, 국민연금 보험료의 <strong>75%</strong>를 대신 내 주는 <strong>실업크레딧</strong>까지 한 화면에서 판정합니다. <strong>2027년 이직자는 하한 68,480원이 현행 상한 68,100원을 넘는 역전</strong>이 생겨, 시행령 개정안(공포 전)과 현행 조문을 나눠 보여 줍니다.</p>
+    <ul class="hero-facts">
+      <li><b>68,480원</b><span>2027년 1일 하한 (8시간 · 최저임금 10,700원)</span></li>
+      <li><b>68,100원</b><span>현행 1일 상한 — 하한이 380원 높음</span></li>
+      <li><b>70,568원</b><span>2027년 개정안 상한 (입법예고 · 공포 전)</span></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- ── 1. 입력 ─────────────────────────────────────────── -->
+    <section class="panel" id="sec-input">
+      <div class="panel-head">
+        <span class="step">1</span>
+        <h2>내 이직 조건을 넣어 주세요</h2>
+        <span class="asof" id="input-asof">2027년 이직 기준</span>
+      </div>
+
+      <div class="field three">
+        <div>
+          <label class="field-label" for="year">이직 연도 (기준이 되는 해)</label>
+          <select id="year">
+            <option value="2027" selected>2027년 이직 — 최저임금 10,700원</option>
+            <option value="2026">2026년 이직 — 최저임금 10,320원</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="amended">2027년 상한액 기준</label>
+          <select id="amended">
+            <option value="0" selected>현행 시행령 — 상한 68,100원 (68,480원 하한)</option>
+            <option value="1">개정안 시행 가정 — 상한 70,568원 (공포 전)</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="hours">이직 전 1일 소정근로시간</label>
+          <select id="hours">
+            <option value="1">1시간</option>
+            <option value="2">2시간</option>
+            <option value="3">3시간</option>
+            <option value="4">4시간</option>
+            <option value="5">5시간</option>
+            <option value="6">6시간</option>
+            <option value="7">7시간</option>
+            <option value="8" selected>8시간 (보통 주 40시간)</option>
+          </select>
+        </div>
+      </div>
+      <p class="hint">상·하한액은 <b>급여를 받는 날이 아니라 이직일</b> 기준입니다. 개정안(고용노동부공고 제2026-446호)은 2026-12-17 기준 <b>입법예고 후 공포 전</b>이라 확정 금액이 아닙니다.</p>
+
+      <div class="field two" style="margin-top:18px">
+        <div>
+          <label class="field-label" for="age">이직 당시 만 나이 (세)</label>
+          <input id="age" type="text" inputmode="numeric" autocomplete="off" value="35" placeholder="예: 35">
+        </div>
+        <div>
+          <label class="field-label" for="disabled">장애인 여부 (50세 이상과 같은 소정급여일수)</label>
+          <select id="disabled">
+            <option value="0" selected>해당 없음</option>
+            <option value="1">장애인 — 50세 이상 표 적용</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field two">
+        <div>
+          <label class="field-label" for="ins-years">고용보험 피보험기간 — 년</label>
+          <input id="ins-years" type="text" inputmode="numeric" autocomplete="off" value="4" placeholder="예: 4">
+        </div>
+        <div>
+          <label class="field-label" for="ins-months">고용보험 피보험기간 — 개월</label>
+          <input id="ins-months" type="text" inputmode="numeric" autocomplete="off" value="0" placeholder="예: 0">
+        </div>
+      </div>
+      <p class="hint">고용보험 <b>피보험기간</b>입니다(근속연수가 아닙니다). 이전 직장에서 구직급여를 받지 않았다면 3년 이내 이직 이력은 합산될 수 있어, 고용24의 피보험자격 이력으로 확인하는 것이 정확합니다.</p>
+
+      <div class="field two">
+        <div>
+          <label class="field-label" for="wage3m">이직 전 3개월 임금총액 (세전, 원)</label>
+          <input id="wage3m" type="text" inputmode="numeric" autocomplete="off" value="9000000" placeholder="예: 9000000">
+        </div>
+        <div>
+          <label class="field-label" for="period-days">이직 전 3개월 총 일수</label>
+          <input id="period-days" type="text" inputmode="numeric" autocomplete="off" value="90" placeholder="보통 89~92">
+        </div>
+      </div>
+      <p class="hint">1일 평균임금 = 3개월 임금총액 ÷ 3개월 총 일수(달력 상 89~92일, 보통 90일로 계산). 상여·수당이 포함된 <b>세전 임금총액</b>을 넣으세요. 빠른 예시: <button type="button" class="chip" data-wage="9000000">월 300만 원</button> <button type="button" class="chip" data-wage="10500000">월 350만 원</button> <button type="button" class="chip" data-wage="12000000">월 400만 원</button></p>
+
+      <details class="calc-basis" open>
+        <summary>조기재취업수당 · 재취업 시점</summary>
+        <div class="field two" style="margin-top:14px">
+          <div>
+            <label class="field-label" for="used-days">재취업할 때까지 이미 받은 소정급여일수 (일)</label>
+            <input id="used-days" type="text" inputmode="numeric" autocomplete="off" value="30" placeholder="예: 30">
+          </div>
+          <div>
+            <label class="field-label">남은 소정급여일수</label>
+            <p class="static-val" id="remain-days">-</p>
+          </div>
+        </div>
+        <p class="hint">조기재취업수당은 <b>재취업한 날의 전날</b> 기준으로 소정급여일수의 <b>절반 이상</b>이 남아 있어야 합니다. 아래 요건을 모두 갖춘 경우에만 지급됩니다.</p>
+        <div class="check-grid">
+          <label class="chk"><input type="checkbox" id="ck-after14" checked> 실업 신고일부터 <b>14일</b>이 지난 뒤 재취업</label>
+          <label class="chk"><input type="checkbox" id="ck-continue12" checked> <b>12개월 이상</b> 계속 고용 (65세 이상은 6개월 인정)</label>
+          <label class="chk"><input type="checkbox" id="ck-wage" checked> 재취업 직장 월평균 임금이 <b>300만 원 미만</b> (2026-11-01 이후 수급자격 신청자)</label>
+          <label class="chk"><input type="checkbox" id="ck-same" checked> 최후 이직 사업주(관련 사업주) 재고용이 <b>아님</b></label>
+          <label class="chk"><input type="checkbox" id="ck-promise" checked> 실업 신고일 이전 채용 약속이 <b>아님</b></label>
+          <label class="chk"><input type="checkbox" id="ck-prior" checked> 재취업일 이전 <b>2년 내</b> 조기재취업수당 수령 이력 없음</label>
+        </div>
+      </details>
+
+      <details class="calc-basis" open>
+        <summary>실업크레딧 (국민연금 보험료 75% 지원)</summary>
+        <div class="field three" style="margin-top:14px">
+          <div>
+            <label class="field-label" for="cr-history">국민연금 가입 이력 (1개월 이상)</label>
+            <select id="cr-history">
+              <option value="1" selected>있음 (가입자 또는 가입자였던 사람)</option>
+              <option value="0">없음</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="cr-assets">재산세 과세표준 합 (원)</label>
+            <input id="cr-assets" type="text" inputmode="numeric" autocomplete="off" value="0" placeholder="6억 원 초과 시 제외">
+          </div>
+          <div>
+            <label class="field-label" for="cr-income">사업·근로소득 제외 종합소득 (연, 원)</label>
+            <input id="cr-income" type="text" inputmode="numeric" autocomplete="off" value="0" placeholder="1,680만 원 초과 시 제외">
+          </div>
+        </div>
+        <p class="hint">대상은 <b>18세 이상 60세 미만</b> 구직급여 수급자입니다. 인정소득은 <b>기초일액 × 30일 × 1/2</b>(상한 70만 원, 하한 41만 원)이고, 2026년 보험료율 <b>9.5%</b>·2027년 <b>10.0%</b>의 75%를 국가가, 25%를 본인이 부담합니다.</p>
+      </details>
+
+      <div class="callout" id="input-error" hidden></div>
+    </section>
+
+    <!-- ── 2. 결과 ─────────────────────────────────────────── -->
+    <section class="panel result" id="sec-result">
+      <div class="panel-head">
+        <span class="step">2</span>
+        <h2>판정 결과</h2>
+        <span class="asof" id="result-asof">2027년 이직 · 현행 시행령</span>
+      </div>
+
+      <div class="rec" id="rec">
+        <span class="rec-tag" id="rec-tag">요약</span>
+        <strong class="rec-title" id="rec-title">-</strong>
+        <p class="rec-text" id="rec-text">-</p>
+        <p class="rec-foot" id="rec-foot">-</p>
+      </div>
+
+      <div class="kpis">
+        <div class="kpi main">
+          <span class="kpi-label">1일 구직급여일액</span>
+          <span class="kpi-value" id="kpi-daily">-</span>
+          <span class="kpi-foot" id="kpi-daily-foot">기초일액 60% · 상·하한 적용</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">소정급여일수</span>
+          <span class="kpi-value" id="kpi-days">-</span>
+          <span class="kpi-foot" id="kpi-days-foot">나이·피보험기간별</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">끝까지 받으면 (구직급여 총액)</span>
+          <span class="kpi-value" id="kpi-total">-</span>
+          <span class="kpi-foot" id="kpi-total-foot">1일 급여 × 소정급여일수</span>
+        </div>
+        <div class="kpi gain">
+          <span class="kpi-label">조기재취업수당</span>
+          <span class="kpi-value" id="kpi-early">-</span>
+          <span class="kpi-foot" id="kpi-early-foot">잔여 소정급여일수 × 50%</span>
+        </div>
+      </div>
+
+      <div class="warn-list" id="warn-list"></div>
+
+      <div class="share-btns" style="margin-top:16px">
+        <button type="button" class="btn primary" id="btn-card">결과 이미지 저장</button>
+        <button type="button" class="btn" id="btn-copy">요약 복사</button>
+        <button type="button" class="btn" id="btn-link">조건 링크 복사</button>
+      </div>
+      <p class="hint" id="share-msg">결과 이미지는 1080×1350 크기로 저장됩니다. 이름·주소는 담기지 않습니다.</p>
+    </section>
+
+    <!-- ── 3. 구직급여 계산 근거 ───────────────────────────── -->
+    <section class="panel" id="sec-calc">
+      <div class="panel-head">
+        <span class="step">3</span>
+        <h2>1일 구직급여일액 계산 근거</h2>
+        <span class="asof" id="calc-asof">2027년 기준</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>단계</th><th class="num">금액</th><th>설명</th></tr></thead>
+          <tbody>
+            <tr><td>이직 전 3개월 임금총액</td><td class="num" id="bd-wage">-</td><td>세전 임금총액</td></tr>
+            <tr><td>3개월 총 일수</td><td class="num" id="bd-days">-</td><td>달력 상 89~92일</td></tr>
+            <tr><td>1일 평균임금</td><td class="num" id="bd-avg">-</td><td>임금총액 ÷ 총 일수 (원 미만 버림)</td></tr>
+            <tr><td>최저기초일액</td><td class="num" id="bd-minbase">-</td><td>최저임금 × 1일 소정근로시간</td></tr>
+            <tr><td>기초일액 상한</td><td class="num" id="bd-capbase">-</td><td>시행령 제68조 — 넘으면 이 금액으로</td></tr>
+            <tr><td>기초일액의 60%</td><td class="num" id="bd-pay60">-</td><td>상한을 먼저 적용한 뒤 × 60%</td></tr>
+            <tr><td>최저구직급여일액 (하한)</td><td class="num" id="bd-minday">-</td><td>최저기초일액 × 80%</td></tr>
+            <tr><td>상한액</td><td class="num" id="bd-capday">-</td><td>기초일액 상한 × 60%</td></tr>
+            <tr><td><b>적용 구직급여일액</b></td><td class="num" id="bd-daypay">-</td><td id="bd-bound">-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note" id="calc-note">-</p>
+
+      <h3 class="sub-h">소정급여일수 (고용보험법 별표 1)</h3>
+      <div class="table-scroll">
+        <table id="days-table">
+          <thead><tr><th>이직 당시 나이</th><th class="num">1년 미만</th><th class="num">1년 이상 3년 미만</th><th class="num">3년 이상 5년 미만</th><th class="num">5년 이상 10년 미만</th><th class="num">10년 이상</th></tr></thead>
+          <tbody>
+            <tr data-row="under50" id="days-under50"><td>50세 미만</td><td class="num">120일</td><td class="num">150일</td><td class="num">180일</td><td class="num">210일</td><td class="num">240일</td></tr>
+            <tr data-row="over50" id="days-over50"><td>50세 이상 · 장애인</td><td class="num">120일</td><td class="num">180일</td><td class="num">210일</td><td class="num">240일</td><td class="num">270일</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">내 조건: <b id="days-mine">-</b> · 대기기간은 실업 신고일부터 7일이며 이 기간에는 구직급여가 지급되지 않습니다(고용보험법 제49조). 수급기간은 이직일 다음 날부터 12개월입니다(제48조).</p>
+    </section>
+
+    <!-- ── 4. 조기재취업수당 ───────────────────────────────── -->
+    <section class="panel" id="sec-early">
+      <div class="panel-head">
+        <span class="step">4</span>
+        <h2>조기재취업수당</h2>
+        <span class="asof" id="early-asof">잔여일수 50%</span>
+      </div>
+      <div class="verdicts two">
+        <article class="verdict" id="verdict-early">
+          <header><span class="v-kind">조기재취업수당</span><span class="v-status" id="vs-early">-</span></header>
+          <p class="v-line"><span class="v-label">남은 소정급여일수</span><b id="e-remain">-</b></p>
+          <p class="v-line"><span class="v-label">이미 받은 일수</span><b id="e-used">-</b></p>
+          <p class="v-line"><span class="v-label">예상 수당</span><b id="e-amount">-</b></p>
+          <p class="v-gap" id="e-reason">-</p>
+        </article>
+        <article class="verdict" id="verdict-compare-early">
+          <header><span class="v-kind">끝까지 vs 조기재취업</span><span class="v-status" id="vs-compare-early">-</span></header>
+          <p class="v-line"><span class="v-label">끝까지 받으면</span><b id="e-total-full">-</b></p>
+          <p class="v-line"><span class="v-label">조기재취업 합계</span><b id="e-total-early">-</b></p>
+          <p class="v-line"><span class="v-label">차이</span><b id="e-diff">-</b></p>
+          <p class="v-gap" id="e-diff-note">-</p>
+        </article>
+      </div>
+      <p class="table-note">조기재취업수당 = 구직급여일액 × 미지급일수(남은 소정급여일수) × 1/2 (고용보험법 제64조, 시행령 제85조). 청구는 원칙적으로 재취업일부터 12개월이 지난 뒤 합니다(시행령 제86조). 지급제외 임금액은 2026-11-01 이후 수급자격 인정 신청자부터 <b>월 3,000,000원</b>입니다(고용노동부고시 제2026-71호).</p>
+    </section>
+
+    <!-- ── 5. 실업크레딧 ──────────────────────────────────── -->
+    <section class="panel" id="sec-credit">
+      <div class="panel-head">
+        <span class="step">5</span>
+        <h2>실업크레딧 (국민연금 보험료 지원)</h2>
+        <span class="asof" id="credit-asof">국가 75% · 본인 25%</span>
+      </div>
+      <div class="verdicts two">
+        <article class="verdict" id="verdict-credit">
+          <header><span class="v-kind">실업크레딧 대상</span><span class="v-status" id="vs-credit">-</span></header>
+          <p class="v-line"><span class="v-label">인정소득 (월)</span><b id="cr-recognized">-</b></p>
+          <p class="v-line"><span class="v-label">연금보험료 (월)</span><b id="cr-total">-</b></p>
+          <p class="v-line"><span class="v-label">국가 지원 75% (월)</span><b id="cr-support">-</b></p>
+          <p class="v-line"><span class="v-label">본인 부담 25% (월)</span><b id="cr-own">-</b></p>
+          <p class="v-gap" id="cr-reason">-</p>
+        </article>
+        <article class="verdict" id="verdict-credit-total">
+          <header><span class="v-kind">수급기간 전체</span><span class="v-status" id="vs-credit-total">-</span></header>
+          <p class="v-line"><span class="v-label">지원 개월 (끝까지)</span><b id="cr-months-full">-</b></p>
+          <p class="v-line"><span class="v-label">국가 지원 합계</span><b id="cr-support-full">-</b></p>
+          <p class="v-line"><span class="v-label">본인 부담 합계</span><b id="cr-own-full">-</b></p>
+          <p class="v-line"><span class="v-label">조기재취업 시 지원 개월</span><b id="cr-months-early">-</b></p>
+          <p class="v-gap" id="cr-total-note">-</p>
+        </article>
+      </div>
+      <p class="table-note">근거: 국민연금법 제19조의2, 같은 법 시행령 제25조의2~제25조의5, 보건복지부고시 제2025-230호·제2026-31호(기준소득월액 하한 41만 원, 2026.7~2027.6). 국민연금법 부칙(법률 제20903호)에 따라 보험료율은 2026년 9.5% → 2027년 10.0%입니다. 구직급여 수급일이 누적 30일이 되는 달마다 고지되며, 본인부담금을 납부해야 가입기간에 추가됩니다.</p>
+    </section>
+
+    <!-- ── 6. 합산 비교 ───────────────────────────────────── -->
+    <section class="panel" id="sec-combined">
+      <div class="panel-head">
+        <span class="step">6</span>
+        <h2>끝까지 수급 vs 조기재취업 — 실업크레딧까지 합산</h2>
+        <span class="asof">국가 지원금 포함</span>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>시나리오</th><th class="num">구직급여</th><th class="num">실업크레딧 국가 지원</th><th class="num">합계 (국가 지원 포함)</th></tr></thead>
+          <tbody>
+            <tr><td>끝까지 수급</td><td class="num" id="cb-full-pay">-</td><td class="num" id="cb-full-credit">-</td><td class="num" id="cb-full-total">-</td></tr>
+            <tr><td>조기재취업수당</td><td class="num" id="cb-early-pay">-</td><td class="num" id="cb-early-credit">-</td><td class="num" id="cb-early-total">-</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note" id="cb-note">-</p>
+
+      <h3 class="sub-h">2026년 vs 2027년 — 같은 조건이면 얼마가 달라지나</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>기준</th><th class="num">1일 구직급여일액</th><th class="num">총액 (소정급여일수 기준)</th><th>적용된 경계</th></tr></thead>
+          <tbody id="cmp-body"></tbody>
+        </table>
+      </div>
+      <p class="table-note">2027년 현행 시행령은 기초일액 상한 113,500원(고용보험법 시행령 제68조, 대통령령 제36588호) 그대로라 상한액 68,100원보다 하한액 68,480원이 커서, 제46조 제2항에 따라 1일 8시간 기준 <b>누구나 68,480원(하한)</b>을 받습니다. 개정안은 상한 기초일액을 <b>최저임금 × 8시간 × 1,000분의 1,374</b>(117,614.4원)로 바꾸어 상한액을 70,568원으로 올리는 내용이며, 2026-12-17 기준 <b>공포 전</b>입니다.</p>
+    </section>
+
+    <!-- ── 7. 법령·기준 ────────────────────────────────────── -->
+    <section class="panel" id="sec-law">
+      <div class="panel-head"><h2>법령·기준 요약 (2026-12-17 확인)</h2></div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>항목</th><th>2026년 이직</th><th>2027년 이직 (현행)</th><th>2027년 이직 (개정안 가정)</th></tr></thead>
+          <tbody>
+            <tr><td>최저임금 (시간급)</td><td>10,320원</td><td>10,700원 (고시 제2026-60호)</td><td>10,700원</td></tr>
+            <tr><td>최저기초일액 (8시간)</td><td>82,560원</td><td>85,600원</td><td>85,600원</td></tr>
+            <tr><td>하한액 (8시간)</td><td>66,048원</td><td>68,480원</td><td>68,480원</td></tr>
+            <tr><td>기초일액 상한</td><td>113,500원</td><td>113,500원</td><td>117,614.4원 (산식)</td></tr>
+            <tr><td>상한액 (60%)</td><td>68,100원</td><td>68,100원 → 하한 우선</td><td>70,568원</td></tr>
+            <tr><td>하한 − 상한</td><td>−2,052원</td><td>+380원 (역전)</td><td>−2,088원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">개정안: 고용보험법 시행령 일부개정령안(고용노동부공고 제2026-446호, 2026-09-22 입법예고, 의견제출 2026-11-02). 2026-12-17 국가법령정보센터의 현행 고용보험법 시행령은 대통령령 제36588호(시행 2026-09-18)이며 제68조는 113,500원 그대로입니다. 개정안은 2027-01-01 시행 예정이고 시행 전 이직자에는 종전 규정을 적용하는 경과조치가 들어 있습니다.</p>
+
+      <h3 class="sub-h">조기재취업수당 요건</h3>
+      <ul class="plain">
+        <li>실업 신고일부터 <b>14일이 지난 뒤</b> 재취업 (고용보험법 시행령 제84조 제1항)</li>
+        <li>재취업한 날의 전날 기준 소정급여일수의 <b>2분의 1 이상</b> 남음</li>
+        <li><b>12개월 이상 계속 고용</b>(또는 12개월 이상 계속 사업). 65세 이상(65세 전부터 피보험자격 유지)은 6개월 이상 인정</li>
+        <li>재취업 월평균 임금 <b>300만 원 미만</b> (고시 제2026-71호, 2026-11-01 이후 수급자격 인정 신청자)</li>
+        <li>최후 이직 사업주(관련 사업주) 재고용·실업 신고일 이전 채용 약속·공무원 채용·병역 대체복무 등은 제외</li>
+        <li>재취업일 이전 <b>2년 내</b> 조기재취업수당을 받은 적이 없어야 함</li>
+      </ul>
+
+      <h3 class="sub-h">실업크레딧 요건</h3>
+      <ul class="plain">
+        <li><b>18세 이상 60세 미만</b> 구직급여 수급자로서 국민연금 가입자 또는 가입자였던 사람</li>
+        <li>재산세 과세표준 합 <b>6억 원 이하</b>, 사업·근로소득을 제외한 종합소득 <b>1,680만 원 이하</b></li>
+        <li>인정소득 = 기초일액 × 30일 × 1/2 (하한 41만 원, 상한 <b>70만 원</b>)</li>
+        <li>연금보험료의 <b>75%를 국가가 지원</b>, 25%는 본인이 납부해야 가입기간 추가 산입</li>
+        <li>구직급여 수급일이 누적 <b>30일</b>이 되는 달마다 고지, 생애 최대 <b>12개월</b></li>
+        <li>신청은 구직급여 종료일이 속하는 달의 다음 달 15일까지 (국민연금공단·고용센터)</li>
+      </ul>
+    </section>
+
+    <!-- ── 8. FAQ ─────────────────────────────────────────── -->
+    <section class="panel faq" id="sec-faq">
+      <div class="panel-head"><h2>자주 묻는 질문</h2></div>
+      <details>
+        <summary>2027년 실업급여는 정말 누구나 68,480원인가요?</summary>
+        <p>2027년 최저임금 10,700원 기준으로 <b>1일 8시간 근로자</b>의 하한액은 68,480원입니다. 현행 시행령의 상한액은 68,100원이라 하한이 380원 더 높습니다. 고용보험법 제46조 제2항은 60% 금액이 최저구직급여일액보다 낮으면 최저구직급여일액을 지급하도록 정해서, 시행령이 개정되지 않으면 8시간 근로자는 임금과 관계없이 68,480원을 받게 됩니다. 다만 상한액을 하한액의 103% 수준으로 올리는 시행령 개정안(공고 제2026-446호)이 2026-12-17 기준 공포 전이라, 공포되면 상한액 70,568원으로 다시 높아집니다.</p>
+      </details>
+      <details>
+        <summary>2027년 개정안 상한액 70,568원은 확정인가요?</summary>
+        <p>아닙니다. 2026-09-22 입법예고된 고용보험법 시행령 일부개정령안(고용노동부공고 제2026-446호)은 기초일액 상한을 "이직일 당시 최저임금 × 8시간 × 1,000분의 1,374"로 바꾸는 내용입니다. 2027년 최저임금 10,700원을 넣으면 117,614.4원 → × 60% = <b>70,568.64원</b>(원 미만 버림 70,568원)입니다. 2026-12-17 국가법령정보센터의 최신 시행령은 대통령령 제36588호(2026-09-18 시행)이고 제68조는 113,500원 그대로라, 공포 전까지는 개정안 가정치로만 봐야 합니다.</p>
+      </details>
+      <details>
+        <summary>12월 31일 퇴사와 1월 1일 퇴사가 그렇게 다른가요?</summary>
+        <p>상한·하한액은 <b>이직일(마지막 근무일)</b> 기준입니다. 2026-12-31 이전 이직자는 최저임금 10,320원·상한 68,100원이 적용되고, 2027-01-01 이후 이직자부터 최저임금 10,700원의 하한 68,480원(현행 시행령 기준)이 적용됩니다. 신청일이나 급여를 받는 날이 아니라 이직일이 기준이니, 12월 31일과 1월 1일 퇴사는 하루 차이로도 1일 금액이 달라질 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>조기재취업수당은 얼마고, 어떤 조건인가요?</summary>
+        <p>조기재취업수당은 <b>구직급여일액 × 남은 소정급여일수 × 1/2</b>입니다(고용보험법 제64조, 시행령 제85조). 재취업한 날의 전날 기준으로 소정급여일수의 <b>절반 이상</b>이 남아 있어야 하고, 실업 신고일부터 <b>14일이 지난 뒤</b> 재취업해야 합니다. 근로자로 재취업하면 <b>12개월 이상 계속 고용</b>되어야 하며(65세 이상은 6개월 인정), 재취업 직장의 월평균 임금이 <b>300만 원 이상</b>이면 지급되지 않습니다(고시 제2026-71호, 2026-11-01 이후 수급자격 인정 신청자). 청구는 원칙적으로 재취업일부터 12개월이 지난 뒤 합니다.</p>
+      </details>
+      <details>
+        <summary>실업크레딧은 얼마나 지원받나요?</summary>
+        <p>인정소득(기초일액 × 30일 × 1/2, 하한 41만 원·상한 70만 원)의 <b>75%를 국가가</b>, 25%를 본인이 냅니다. 2026년 보험료율 9.5% 기준 인정소득 70만 원이면 월 보험료 66,500원 중 국가가 49,860원, 본인이 16,640원입니다(재원별 10원 미만 버림). 2027년에는 보험료율 10.0%로 올라 월 보험료 70,000원 중 국가 52,500원, 본인 17,500원이 됩니다. 구직급여 수급일이 누적 30일이 되는 달마다 한 달씩, 생애 최대 12개월입니다.</p>
+      </details>
+      <details>
+        <summary>실업크레딧 대상이 안 되는 경우는요?</summary>
+        <p>18세 미만 또는 60세 이상, 국민연금 가입 이력이 없는 사람, 재산세 과세표준 합이 <b>6억 원을 초과</b>하거나 사업·근로소득을 제외한 종합소득이 <b>1,680만 원을 초과</b>하는 사람은 지원받을 수 없습니다(국민연금법 제19조의2, 시행령 제25조의2). 또 본인 부담 연금보험료를 납부하지 않으면 가입기간에 추가되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>대기기간과 지급 기간은 어떻게 되나요?</summary>
+        <p>실업 신고일부터 <b>7일</b>은 대기기간으로 구직급여가 지급되지 않습니다(고용보험법 제49조). 수급기간은 이직일 다음 날부터 <b>12개월</b>이며, 이 기간 안에 소정급여일수(120~270일)를 한도로 지급합니다(제48조). 소정급여일수는 재취업 전날까지 남은 일수가 기준이고, 실제 지급은 실업인정을 받은 날 수만큼 이루어집니다.</p>
+      </details>
+      <details>
+        <summary>입력한 정보가 저장되거나 전송되나요?</summary>
+        <p>저장되지 않습니다. 모든 계산은 <b>브라우저 안에서만</b> 이루어지고 서버로 전송되지 않습니다. 이름·주민등록번호·주소는 받지 않으며, 공유 링크에는 숫자와 선택값만 담깁니다. 익명 방문 통계(GA4)만 집계합니다.</p>
+      </details>
+    </section>
+
+    <section class="panel privacy" id="sec-privacy">
+      <h2>개인정보</h2>
+      <p>입력한 임금·나이·재산 값은 기기 안에서만 계산되며 서버로 전송되지 않습니다 · 익명 방문 통계(GA4)만 집계. 이름·주민등록번호·주소는 받지 않으며, 공유 링크에는 숫자와 선택값만 담깁니다.</p>
+    </section>
+  </main>
+
+  <!-- 도구 링크 -->
+  <nav class="tool-links" aria-label="같은 곳에서 만든 도구">
+    <a class="tool-link" href="./" aria-current="page">
+      <span class="tl-tag">일·고용</span>
+      <b>실업급여플랜</b>
+      <small>구직급여·조기재취업·실업크레딧</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/welfare-plan/">
+      <span class="tl-tag">복지·지원금</span>
+      <b>복지급여플랜</b>
+      <small>2027 기초생활보장 수급자격</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/health-plan/">
+      <span class="tl-tag">건강보험</span>
+      <b>건보플랜</b>
+      <small>피부양자 탈락·지역가입자</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/kidsbenefit/">
+      <span class="tl-tag">아이 지원금</span>
+      <b>아이플랜</b>
+      <small>0~8세 지원금 타임라인</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/leaveplan/">
+      <span class="tl-tag">육아휴직</span>
+      <b>리브플랜</b>
+      <small>육아휴직 급여·6+6</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/rent-plan/">
+      <span class="tl-tag">월세</span>
+      <b>월세플랜</b>
+      <small>세액공제 vs 현금영수증</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/lease-plan/">
+      <span class="tl-tag">주거·계약</span>
+      <b>전세플랜</b>
+      <small>전세 D-day·확정일자</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/jeonse-loan/">
+      <span class="tl-tag">주거·계약</span>
+      <b>전세대출플랜</b>
+      <small>버팀목 4종 자격·금리</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/yearend-card/">
+      <span class="tl-tag">연말정산</span>
+      <b>카드플랜</b>
+      <small>25% 문턱·카드 배분</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/pension-plan/">
+      <span class="tl-tag">연금·절세</span>
+      <b>연금플랜</b>
+      <small>연금저축·IRP·ISA 세액공제</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/checkupplan/">
+      <span class="tl-tag">건강검진</span>
+      <b>검진플랜</b>
+      <small>가족 건강검진·5년 캘린더</small>
+    </a>
+    <a class="tool-link" href="https://jkjh4214-art.github.io/parking-compare/">
+      <span class="tl-tag">금리</span>
+      <b>금리플랜</b>
+      <small>파킹통장·예적금 비교</small>
+    </a>
+  </nav>
+
+  <footer>
+    <p><a href="https://jkjh4214-art.github.io/">도구 모음</a> · <a href="./">실업급여플랜</a> · <a href="https://jkjh4214-art.github.io/welfare-plan/">복지급여플랜</a> · <a href="https://jkjh4214-art.github.io/health-plan/">건보플랜</a> · <a href="https://jkjh4214-art.github.io/kidsbenefit/">아이플랜</a> · <a href="https://jkjh4214-art.github.io/leaveplan/">리브플랜</a> · <a href="https://jkjh4214-art.github.io/rent-plan/">월세플랜</a> · <a href="https://jkjh4214-art.github.io/lease-plan/">전세플랜</a> · <a href="https://jkjh4214-art.github.io/jeonse-loan/">전세대출플랜</a> · <a href="https://jkjh4214-art.github.io/yearend-card/">카드플랜</a> · <a href="https://jkjh4214-art.github.io/pension-plan/">연금플랜</a> · <a href="https://jkjh4214-art.github.io/checkupplan/">검진플랜</a> · <a href="https://jkjh4214-art.github.io/parking-compare/">금리플랜</a> · <a href="https://jkjh4214-art.github.io/privacy-ledger/">내 폰만 가계부</a></p>
+    <p class="fine">실업급여플랜은 정보 제공용 계산기이며 수급 자격·금액을 확정하지 않습니다. 고용보험법(법률 제21699호)·시행령(대통령령 제36588호) 제68조·제84조~제86조, 고용노동부고시 제2026-60호(2027 최저임금)·제2026-71호(조기재취업수당 지급제외 임금), 고용보험법 시행령 일부개정령안(고용노동부공고 제2026-446호, 입법예고), 국민연금법 제19조의2와 같은 법 시행령·보건복지부고시 제2025-230호·제2026-31호를 2026년 12월 17일에 확인해 반영했습니다. 실제 수급 자격과 지급액은 고용센터 심사·결정에 따릅니다. © 2026 UnemploymentPlan</p>
+  </footer>
+</div>
+
+<script src="engine.js?v=20261217a"></script>
+<script src="app.js?v=20261217a"></script>
+</body>
+</html>
